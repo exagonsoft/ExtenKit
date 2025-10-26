@@ -1,0 +1,31 @@
+body {
+  font-family: sans-serif;
+  min-width: 250px;
+  min-height: 200px;
+  padding: 1rem;
+  background: #f8fafc;
+}
+button {
+  margin: 4px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  background: #0078ff;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #005cd1;
+}
+
+h2,
+h3 {
+  margin-top: 0;
+}
+
+input {
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

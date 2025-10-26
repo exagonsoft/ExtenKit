@@ -1,0 +1,36 @@
+{
+  "name": "create-extenkit",
+  "version": "1.0.0",
+  "description": "⚡ The fastest way to scaffold cross-browser extensions with ExtenKit — no build tools, pure JS.",
+  "type": "module",
+  "bin": {
+    "create-extenkit": "./cli/bin.js"
+  },
+  "files": [
+    "cli/",
+    "core/"
+  ],
+  "keywords": [
+    "browser-extension",
+    "chrome-extension",
+    "firefox-extension",
+    "manifestv3",
+    "scaffolding",
+    "cli",
+    "framework",
+    "extenkit"
+  ],
+  "author": "Exagon-Soft",
+  "license": "MIT",
+  "homepage": "https://github.com/exagonsoft/ExtenKit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exagonsoft/ExtenKit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/exagonsoft/ExtenKit/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

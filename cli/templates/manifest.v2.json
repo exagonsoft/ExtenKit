@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "name": "{{EXTENSION_NAME}}",
+  "version": "1.0",
+  "description": "A Firefox-compatible extension built with ExtenKit.",
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": "assets/icon.png"
+  },
+  "background": {
+    "scripts": ["modules/background/background.js"],
+    "persistent": false
+  },
+  "options_ui": {
+    "page": "modules/options/options.html",
+    "open_in_tab": true
+  },
+  "permissions": ["storage", "tabs", "<all_urls>"],
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "64": "assets/icon.png"
+  }
+}
