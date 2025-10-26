@@ -1,7 +1,7 @@
 {
   "name": "create-extenkit",
   "version": "1.0.0",
-  "description": "⚡ The fastest way to scaffold cross-browser extensions with ExtenKit — no build tools, pure JS.",
+  "description": "🧩 ExtenKit CLI — Build modular browser extensions with zero config.",
   "type": "module",
   "bin": {
     "create-extenkit": "./cli/bin.js"

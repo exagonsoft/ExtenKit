@@ -2,6 +2,9 @@
 
 > A lightweight, build-free JavaScript framework for creating cross-browser extensions — with a single command.
 
+[![npm version](https://img.shields.io/npm/v/create-extenkit.svg)](https://www.npmjs.com/package/create-extenkit)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 ---
 
 ## 🚀 What is ExtenKit?
